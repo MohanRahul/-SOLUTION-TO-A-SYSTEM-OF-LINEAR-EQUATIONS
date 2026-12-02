@@ -16,6 +16,8 @@ End the program
 ## Program:
 
 ## Output:
+<img width="970" height="741" alt="image" src="https://github.com/user-attachments/assets/58bb9ee3-e3eb-4582-b6a8-49eb473e3533" />
+
 ## Result: 
 Thus the solutions for the linear equations are successfully solved using python program
 
