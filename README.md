@@ -28,7 +28,9 @@ C=np.linalg.solve(A,B)
 
 print(C)
 
-## Output:<img width="1235" height="727" alt="{84269DD0-9D52-422E-8D7E-7F38FA71E89E}" src="https://github.com/user-attachments/assets/711f8848-2471-4734-be7f-2117eaa65cc3" />
+## Output:
+<img width="970" height="741" alt="image" src="https://github.com/user-attachments/assets/1780574a-919e-4835-a7f3-0fecbc8392c9" />
+
 
 ## Result: 
 Thus the solutions for the linear equations are successfully solved using python program
